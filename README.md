@@ -1,2 +1,2 @@
 # SaborExpress
-Aprendi logica de programação na faculdade, e o requisito para aprender tal conteudo foi: Python, Portugol, VisuAlG, fiz este projeto, para reforçar meu aprendizado.
+Este projeto foi desenvolvido com o objetivo de reforçar os conhecimentos adquiridos na disciplina de Lógica de Programação, cursada no primeiro período da faculdade. Durante os estudos, foram utilizados Python, Portugol e VisuAlg como ferramentas para compreender conceitos fundamentais da programação.
